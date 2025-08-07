@@ -1,3 +1,4 @@
+import 'package:demo1/screens/chat_screen.dart';
 import 'package:flutter/material.dart';
 import '../widgets/search_bar.dart';
 import '../widgets/profile_drawer.dart';
@@ -50,8 +51,7 @@ class _HomeScreenState extends State<HomeScreen> {
           Column(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
-              Text("User:"),
-              Text("Maruf"),
+              Text("User: Maruf"),
               ElevatedButton(onPressed: _changeText, child: Text(buttonText)),
             ],
           ),
@@ -81,6 +81,8 @@ class _HomeScreenState extends State<HomeScreen> {
           ? _buildDashboard()
           : _selectedIndex == 1
           ? const QuizScreen()
+          : _selectedIndex == 2
+          ? const Basic()
           : const SettingsScreen(),
       bottomNavigationBar: BottomNavBar(
         currentIndex: _selectedIndex,

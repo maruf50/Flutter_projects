@@ -18,7 +18,7 @@ class LineChartWidget extends StatelessWidget {
             spots: [
               FlSpot(1, 30),
               FlSpot(2, 60),
-              FlSpot(3, 20),
+              FlSpot(3, 65),
               FlSpot(4, 25),
               FlSpot(5, 3),
             ],
