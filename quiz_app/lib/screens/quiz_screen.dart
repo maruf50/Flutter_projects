@@ -42,7 +42,7 @@ class _QuizScreenState extends State<QuizScreen> {
               tileColor: clr,
               onTap: () {
                 setState(() {
-                  clr = Colors.blueAccent;
+                  clr = const Color.fromARGB(255, 255, 68, 68);
                 });
               },
             ),
