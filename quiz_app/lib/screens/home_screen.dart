@@ -67,7 +67,9 @@ class _HomeScreenState extends State<HomeScreen> {
       key: _scaffoldKey,
       endDrawer: const ProfileDrawer(),
       appBar: AppBar(
+        //backgroundColor: Colors.white,
         backgroundColor: Colors.white,
+        foregroundColor: Colors.black,
         elevation: 1,
         title: const SearchBarWidget(),
         actions: [
@@ -83,7 +85,9 @@ class _HomeScreenState extends State<HomeScreen> {
           ? const QuizScreen()
           : _selectedIndex == 2
           ? const Basic()
-          : const SettingsScreen(),
+          : _selectedIndex == 3
+          ? const SettingsScreen()
+          : _buildDashboard(),
       bottomNavigationBar: BottomNavBar(
         currentIndex: _selectedIndex,
         onTap: _onNavItemTapped,
